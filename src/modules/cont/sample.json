@@ -1,0 +1,2529 @@
+{
+ "meta": {
+  "title": "Continuity Atlas",
+  "org": "Example Organisation",
+  "preparedBy": "Business Continuity",
+  "updated": "2026-11-26",
+  "revision": 1,
+  "note": "Illustrative example register, as the web atlas opens with."
+ },
+ "schemaVersion": 1,
+ "records": [
+  {
+   "id": "APP-001",
+   "kind": "application",
+   "name": "Payment gateway",
+   "owner": "Technology Operations",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [
+    "VEND-001",
+    "NET-001"
+   ],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 6,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "APP-002",
+   "kind": "application",
+   "name": "Core banking platform",
+   "owner": "Technology Operations",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [
+    "DATA-001",
+    "SITE-001"
+   ],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 2,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "APP-003",
+   "kind": "application",
+   "name": "Customer relationship management",
+   "owner": "Customer Services",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [
+    "VEND-002"
+   ],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 8,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "APP-004",
+   "kind": "application",
+   "name": "Regulatory reporting platform",
+   "owner": "Risk & Compliance",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [
+    "DATA-002"
+   ],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 24,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "APP-005",
+   "kind": "application",
+   "name": "Order management system",
+   "owner": "Operations",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [
+    "SITE-001"
+   ],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "APP-006",
+   "kind": "application",
+   "name": "Identity & access management",
+   "owner": "Technology Operations",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 1,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "DATA-001",
+   "kind": "data",
+   "name": "Transaction ledger",
+   "owner": "Finance",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [
+    "SITE-001"
+   ],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 2,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "DATA-002",
+   "kind": "data",
+   "name": "Regulatory data warehouse",
+   "owner": "Risk & Compliance",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 12,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "VEND-001",
+   "kind": "vendor",
+   "name": "Primary cloud provider",
+   "owner": "Technology Operations",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 2,
+   "sla": 8,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "VEND-002",
+   "kind": "vendor",
+   "name": "Customer communications provider",
+   "owner": "Customer Services",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 8,
+   "sla": 12,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "VEND-003",
+   "kind": "vendor",
+   "name": "Logistics partner",
+   "owner": "Operations",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 6,
+   "sla": 24,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "SITE-001",
+   "kind": "site",
+   "name": "Primary operations centre",
+   "owner": "Facilities",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "SITE-002",
+   "kind": "site",
+   "name": "Secondary recovery site",
+   "owner": "Facilities",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 2,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "NET-001",
+   "kind": "network",
+   "name": "Primary WAN connection",
+   "owner": "Technology Operations",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 3,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "ROLE-001",
+   "kind": "role",
+   "name": "Payments operations lead",
+   "owner": "Operations",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 1,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "ROLE-002",
+   "kind": "role",
+   "name": "Compliance reporting officer",
+   "owner": "Risk & Compliance",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 2,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "ROLE-003",
+   "kind": "role",
+   "name": "Customer services lead",
+   "owner": "Customer Services",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 1,
+   "sla": 4,
+   "backup": "Deputy services lead",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "PROC-001",
+   "kind": "process",
+   "name": "Payment processing",
+   "owner": "Finance",
+   "description": "Maintain essential payment processing activities during a disruption.",
+   "externalRefs": "",
+   "dependencies": [
+    "APP-001",
+    "APP-002",
+    "ROLE-001"
+   ],
+   "scope": [],
+   "tier": "Tier 1",
+   "critical": true,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 0.25,
+   "mbco": "50% of normal service capacity",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Regulatory": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Customer": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Reputational": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Safety": [
+     1,
+     1,
+     2,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "PROC-002",
+   "kind": "process",
+   "name": "Customer support",
+   "owner": "Customer Services",
+   "description": "Maintain essential customer support activities during a disruption.",
+   "externalRefs": "",
+   "dependencies": [
+    "APP-003",
+    "ROLE-003",
+    "SITE-001"
+   ],
+   "scope": [],
+   "tier": "Tier 1",
+   "critical": true,
+   "mtpd": 48,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "50% of normal service capacity",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Regulatory": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Customer": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Reputational": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Safety": [
+     1,
+     1,
+     2,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "PROC-003",
+   "kind": "process",
+   "name": "Regulatory reporting",
+   "owner": "Risk & Compliance",
+   "description": "Maintain essential regulatory reporting activities during a disruption.",
+   "externalRefs": "",
+   "dependencies": [
+    "APP-004",
+    "ROLE-002"
+   ],
+   "scope": [],
+   "tier": "Tier 1",
+   "critical": true,
+   "mtpd": 72,
+   "rto": 8,
+   "rpo": 1,
+   "mbco": "50% of normal service capacity",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Regulatory": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Customer": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Reputational": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Safety": [
+     1,
+     1,
+     2,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "PROC-004",
+   "kind": "process",
+   "name": "Order fulfilment",
+   "owner": "Operations",
+   "description": "Maintain essential order fulfilment activities during a disruption.",
+   "externalRefs": "",
+   "dependencies": [
+    "APP-005",
+    "VEND-003",
+    "SITE-001"
+   ],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": true,
+   "mtpd": 72,
+   "rto": 8,
+   "rpo": 0.25,
+   "mbco": "50% of normal service capacity",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Regulatory": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Customer": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Reputational": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Safety": [
+     1,
+     1,
+     2,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "PROC-005",
+   "kind": "process",
+   "name": "Treasury management",
+   "owner": "Finance",
+   "description": "Maintain essential treasury management activities during a disruption.",
+   "externalRefs": "",
+   "dependencies": [
+    "APP-002",
+    "DATA-001",
+    "ROLE-001"
+   ],
+   "scope": [],
+   "tier": "Tier 1",
+   "critical": true,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "50% of normal service capacity",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Regulatory": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Customer": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Reputational": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Safety": [
+     1,
+     1,
+     2,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "PROC-006",
+   "kind": "process",
+   "name": "Supplier management",
+   "owner": "Procurement",
+   "description": "Maintain essential supplier management activities during a disruption.",
+   "externalRefs": "",
+   "dependencies": [
+    "APP-003",
+    "VEND-003"
+   ],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": true,
+   "mtpd": 168,
+   "rto": 24,
+   "rpo": 1,
+   "mbco": "50% of normal service capacity",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Regulatory": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Customer": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Reputational": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Safety": [
+     1,
+     1,
+     2,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "PROC-007",
+   "kind": "process",
+   "name": "Payroll administration",
+   "owner": "People & Culture",
+   "description": "Maintain essential payroll administration activities during a disruption.",
+   "externalRefs": "",
+   "dependencies": [
+    "APP-002",
+    "DATA-001"
+   ],
+   "scope": [],
+   "tier": "Tier 3",
+   "critical": false,
+   "mtpd": 168,
+   "rto": 48,
+   "rpo": 0.25,
+   "mbco": "50% of normal service capacity",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Regulatory": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Customer": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Reputational": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Safety": [
+     1,
+     1,
+     2,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "PROC-008",
+   "kind": "process",
+   "name": "Internal communications",
+   "owner": "People & Culture",
+   "description": "Maintain essential internal communications activities during a disruption.",
+   "externalRefs": "",
+   "dependencies": [
+    "APP-003"
+   ],
+   "scope": [],
+   "tier": "Tier 3",
+   "critical": false,
+   "mtpd": 168,
+   "rto": 24,
+   "rpo": 1,
+   "mbco": "50% of normal service capacity",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Regulatory": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Customer": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Reputational": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Safety": [
+     1,
+     1,
+     2,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "PROC-009",
+   "kind": "process",
+   "name": "Financial reconciliation",
+   "owner": "Finance",
+   "description": "Maintain essential financial reconciliation activities during a disruption.",
+   "externalRefs": "",
+   "dependencies": [
+    "APP-002",
+    "DATA-001",
+    "SITE-001"
+   ],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": true,
+   "mtpd": 72,
+   "rto": 12,
+   "rpo": 1,
+   "mbco": "50% of normal service capacity",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Regulatory": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Customer": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Reputational": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Safety": [
+     1,
+     1,
+     2,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "PROC-010",
+   "kind": "process",
+   "name": "Access provisioning",
+   "owner": "Technology Operations",
+   "description": "Maintain essential access provisioning activities during a disruption.",
+   "externalRefs": "",
+   "dependencies": [
+    "APP-006",
+    "SITE-001"
+   ],
+   "scope": [],
+   "tier": "Tier 2",
+   "critical": true,
+   "mtpd": 48,
+   "rto": 8,
+   "rpo": 0.25,
+   "mbco": "50% of normal service capacity",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Regulatory": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Customer": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Reputational": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Safety": [
+     1,
+     1,
+     2,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "PROC-011",
+   "kind": "process",
+   "name": "Records management",
+   "owner": "Risk & Compliance",
+   "description": "Maintain essential records management activities during a disruption.",
+   "externalRefs": "",
+   "dependencies": [
+    "DATA-002"
+   ],
+   "scope": [],
+   "tier": "Tier 4",
+   "critical": false,
+   "mtpd": 168,
+   "rto": 72,
+   "rpo": 1,
+   "mbco": "50% of normal service capacity",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Regulatory": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Customer": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Reputational": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Safety": [
+     1,
+     1,
+     2,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "PROC-012",
+   "kind": "process",
+   "name": "Workplace services",
+   "owner": "Facilities",
+   "description": "Maintain essential workplace services activities during a disruption.",
+   "externalRefs": "",
+   "dependencies": [
+    "SITE-001",
+    "SITE-002"
+   ],
+   "scope": [],
+   "tier": "Tier 4",
+   "critical": false,
+   "mtpd": 168,
+   "rto": 48,
+   "rpo": 1,
+   "mbco": "50% of normal service capacity",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Regulatory": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Customer": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Reputational": [
+     1,
+     2,
+     4,
+     4,
+     5
+    ],
+    "Safety": [
+     1,
+     1,
+     2,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "PLAN-001",
+   "kind": "plan",
+   "name": "Payment service recovery",
+   "owner": "Finance",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [
+    "PROC-001",
+    "PROC-005"
+   ],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "Fail over to the secondary processing environment.",
+   "version": "2.3",
+   "reviewed": "2026-09-14",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "PLAN-002",
+   "kind": "plan",
+   "name": "Customer support continuity",
+   "owner": "Customer Services",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [
+    "PROC-002"
+   ],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "Reroute calls and operate from the recovery site.",
+   "version": "1.4",
+   "reviewed": "2025-05-08",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "PLAN-003",
+   "kind": "plan",
+   "name": "Regulatory reporting recovery",
+   "owner": "Risk & Compliance",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [
+    "PROC-003"
+   ],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "Use validated extracts and manual reconciliation.",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "PLAN-004",
+   "kind": "plan",
+   "name": "Operations recovery",
+   "owner": "Operations",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [
+    "PROC-004",
+    "PROC-006",
+    "PROC-009",
+    "PROC-010"
+   ],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "Restore core systems before restarting fulfilment.",
+   "version": "3.1",
+   "reviewed": "2026-08-20",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "PLAN-005",
+   "kind": "plan",
+   "name": "People services continuity",
+   "owner": "People & Culture",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [
+    "PROC-007",
+    "PROC-008"
+   ],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.1",
+   "reviewed": "2026-07-02",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "PLAN-006",
+   "kind": "plan",
+   "name": "Facilities recovery",
+   "owner": "Facilities",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [
+    "PROC-012"
+   ],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "2.0",
+   "reviewed": "2026-06-18",
+   "date": "",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "",
+   "actual": 0,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "EX-001",
+   "kind": "exercise",
+   "name": "Payment failover simulation",
+   "owner": "Finance",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [
+    "PROC-001",
+    "PROC-005"
+   ],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "2026-10-21",
+   "type": "Simulation",
+   "result": "Passed",
+   "findings": "Gateway restoration exceeded the declared objective by two hours.",
+   "actual": 6,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "EX-002",
+   "kind": "exercise",
+   "name": "Customer support tabletop",
+   "owner": "Customer Services",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [
+    "PROC-002"
+   ],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "2026-09-30",
+   "type": "Tabletop",
+   "result": "Passed",
+   "findings": "Communications handover needs improvement.",
+   "actual": 5,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "EX-003",
+   "kind": "exercise",
+   "name": "Operations walkthrough",
+   "owner": "Operations",
+   "description": "",
+   "externalRefs": "",
+   "dependencies": [],
+   "scope": [
+    "PROC-004",
+    "PROC-009",
+    "PROC-010"
+   ],
+   "tier": "Tier 2",
+   "critical": false,
+   "mtpd": 24,
+   "rto": 4,
+   "rpo": 1,
+   "mbco": "",
+   "recovery": 4,
+   "sla": 4,
+   "backup": "",
+   "strategy": "",
+   "version": "1.0",
+   "reviewed": "",
+   "date": "2026-08-12",
+   "type": "Walkthrough",
+   "result": "Passed",
+   "findings": "Restore order confirmed.",
+   "actual": 6,
+   "impacts": {
+    "Financial": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Regulatory": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Customer": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Reputational": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Safety": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "vocabulary": {},
+ "updatedAt": "2026-11-26T12:00:00.000Z",
+ "reviewDays": 365,
+ "sample": true,
+ "acceptances": []
+}
