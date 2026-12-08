@@ -14,7 +14,7 @@ export function ImportDialog({ close }: { close(): void }) {
   const [name, setName] = useState(''), [err, setErr] = useState(''), [paste, setPaste] = useState('');
   const file = useRef<HTMLInputElement>(null);
   const fields = ['id', ...A.fieldsByKind[kind], ...(kind === 'process' ? ['critical', 'impacts', ...dimensions.flatMap(d => horizons.map(h => `${d.toLowerCase()}_${h}h`))] : [])];
-  const preview = useMemo(() => previewImport(grid, mapping, kind as never, A.DB.records), [grid, mapping, kind]);
+  const preview = useMemo(() => previewImport(grid, mapping, kind as never, A.DB.records), [A.DB.records, grid, mapping, kind]);
   const valid = preview.filter(r => !r.errors.length), headers = grid[0] ?? [];
   const take = (text: string, fname: string) => {
     try {

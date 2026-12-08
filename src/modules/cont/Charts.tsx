@@ -1,6 +1,7 @@
 // The Continuity Atlas's drawings: the original's impact curve, focused dependency graph,
 // recovery timeline and tier chart, and Fig. 1.1, the string diagram of every process and
 // everything it depends on, which the atlas opens on.
+import { FitText } from '../kit/FitText';
 import { Fragment, useEffect } from 'react';
 import { MapFind } from '../kit/MapFind';
 import { Btn, Page, Progress, SHEET_NO, useAA, type Any } from './ui';
@@ -42,7 +43,7 @@ export function FocusGraph({ focus, compact = false }: { focus: Any; compact?: b
       {nodes.map((r: Any) => { const p = pos.get(r.id)!; const w = r.id === focus.id ? 180 : 144;
         return <g key={r.id} transform={`translate(${p.x},${p.y})`} className={'gnode k-' + r.kind + (st.sel === r.id ? ' sel' : '')} data-sel={r.id} onClick={print ? undefined : e => { e.stopPropagation(); select(r.id); }} style={print ? undefined : { cursor: 'pointer' }}>
           <rect x={-w / 2} y={-20} width={w} height={40} rx={3} /><text className="gid" textAnchor="middle" y={-4}>{r.id} {r.kind !== 'process' ? '· ' + A.hoursText(r.kind === 'vendor' ? Math.max(r.recovery, r.sla) : r.recovery) : ''}</text>
-          <text className="gname" textAnchor="middle" y={10}>{r.name.length > w / 5.5 ? r.name.slice(0, Math.floor(w / 5.5) - 1) + '…' : r.name}</text><title>{`${r.name} · ${r.owner}`}</title></g>; })}
+          <FitText className="gname" textAnchor="middle" y={10} w={w - 12} text={r.name} /><title>{`${r.name} · ${r.owner}`}</title></g>; })}
     </svg>
     <div className="glegend"><span><i className="dot p" />Process</span><span><i className="dot a" />Application / data</span><span><i className="dot d" />Supporting dependency</span></div></div>;
 }
@@ -107,8 +108,8 @@ export function StringMap() {
     <svg xmlns="http://www.w3.org/2000/svg" id="ctmap" className={'cmap' + (lit.size ? ' focus' : '')} viewBox={`0 0 ${L.W} ${L.H}`} width={L.W * z} height={L.H * z} style={print ? { maxWidth: '100%', height: 'auto' } : undefined}
       onClick={() => { if (!print && st.sel) select(null); }}>
       <rect className="bg" x={0} y={0} width={L.W} height={L.H} />
-      <text className="figcap" x={P} y={22}>FIG. 1.1 · DEPENDENCY MAP · {String(A.DB.meta.org || '').toUpperCase()} · {A.plural(an.processes.length, 'PROCESS', 'PROCESSES')} · REV. {A.DB.meta.revision}</text>
-      <text className="figcap t" x={L.W - P} y={22} textAnchor="end">Each line runs from what depends to what it depends on; red where the dependency cannot recover inside the process RTO</text>
+      <FitText className="figcap" x={P} y={22} w={L.W - 2 * P} text={'FIG. 1.1 · DEPENDENCY MAP · ' + String(A.DB.meta.org || '').toUpperCase() + ' · ' + A.plural(an.processes.length, 'PROCESS', 'PROCESSES') + ' · REV. ' + A.DB.meta.revision} />
+      <FitText className="figcap t" x={P} y={38} w={L.W - 2 * P} text="Each line runs from what depends to what it depends on; red where the dependency cannot recover inside the process RTO" />
       {heads.map((h: Any) => <Fragment key={h.c}><text className="ghd" x={P + h.c * (NW + GAP)} y={TOP - 16}>{h.label} · {h.n}</text><line className="colrule" x1={P + h.c * (NW + GAP)} y1={TOP - 10} x2={P + h.c * (NW + GAP) + NW} y2={TOP - 10} /></Fragment>)}
       {edges.map((e: Any, i: number) => { const a = L.at[e.a.id], b = L.at[e.b.id]; const sx = a.x + NW, sy = a.y + NH / 2, tx = b.x, ty = b.y + NH / 2;
         const back = tx <= sx, mx = back ? sx + 16 + (e.k % 4) * 4 : tx - GAP / 2 + (e.k % 5) * 4 - 8;
@@ -122,8 +123,8 @@ export function StringMap() {
           data-tip={A.esc('<b>' + A.esc(r.id + ' ' + r.name) + '</b><br>' + A.esc(A.singular[r.kind]) + (r.owner ? ' · ' + A.esc(r.owner) : '') + '<br>' + (r.kind === 'process' ? 'RTO ' + A.hoursText(r.rto) + ', MTPD ' + A.hoursText(r.mtpd) + ', ' + A.esc(r.tier) : 'Recovers in ' + A.hoursText(achievable) + (r.kind === 'vendor' ? ' (SLA ' + A.hoursText(r.sla) + ')' : '')))}>
           <rect className="nb" x={p.x} y={p.y} width={NW} height={NH} />
           {r.kind === 'process' && r.critical ? <rect className="cbar" x={p.x} y={p.y} width={4} height={NH} /> : null}
-          <text className="nid" x={p.x + 10} y={p.y + 15}>{r.id} · {r.kind === 'process' ? A.trunc(r.tier, 10).toUpperCase() : MAPK[r.kind]}</text>
-          <text className="nname" x={p.x + 10} y={p.y + 31}>{A.trunc(r.name, flag ? 17 : 27)}</text>
+          <FitText className="nid" x={p.x + 10} y={p.y + 15} w={NW - 18 - 62} text={r.id + ' · ' + (r.kind === 'process' ? String(r.tier || '').toUpperCase() : MAPK[r.kind])} />
+          <FitText className="nname" x={p.x + 10} y={p.y + 31} w={NW - 18 - (flag ? flag.length * 6.6 + 8 : 0)} text={r.name} />
           <text className="nh" x={p.x + NW - 8} y={p.y + 15} textAnchor="end">{r.kind === 'process' ? 'RTO ' + A.hoursText(r.rto) : A.hoursText(achievable)}</text>
           {flag ? <text className="nflag" x={p.x + NW - 8} y={p.y + 31} textAnchor="end">{flag}</text> : null}
         </g>; })}
@@ -141,8 +142,10 @@ export function StringMap() {
 export function MapSheet() {
   const { A, st, redraw, openForm, print } = useAA();
   const procs = A.recs('process'), focus = st.focus ? A.obj(st.focus) : null;
+  // eslint-disable-next-line react-hooks/exhaustive-deps -- only when the focus changes; A and redraw are the same throughout
   useEffect(() => { if (st.focus && !A.obj(st.focus)) { st.focus = ''; redraw(); } }, [st.focus]);
   // the first draw has no sheet to measure; fit again once it has
+  // eslint-disable-next-line react-hooks/exhaustive-deps -- fits once, when the sheet first has a size
   useEffect(() => { if (st.gz == null) redraw(); }, []);
   const zoom = (f: number | null) => { st.gz = f == null ? null : Math.max(0.4, Math.min(1.7, Math.round(zoomOf(A) * f * 100) / 100)); redraw(); };
   return (

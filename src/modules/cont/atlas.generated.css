@@ -728,6 +728,9 @@
 #cont .ndg .nd-dev.stub .nscbar{fill:var(--muted)}
 #cont .ndg .stn2.cdec{fill:var(--g3);font-weight:600}
 
+/* standard text is 10px: headings and marks the browser would shrink (h5, h6, sub, sup, small) stay at it */
+#cont h5,#cont h6,#cont sub,#cont sup,#cont small{font-size:10px}
+
 /* The Continuity Atlas's own rules, after the atlas family stylesheet (net/net.css). Edit here, then run node scripts/scope-css.mjs cont. */
 
 #cont .tone{display:inline-block;border:1px solid var(--rule);padding:0 5px;font-size:10px;letter-spacing:.04em;white-space:nowrap;background:var(--sheet);color:var(--ink2);line-height:1.5}
